@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.buzzstride.team",
+        "sha256_cert_fingerprints": ["C7:54:71:33:8D:24:1B:F7:19:18:03:FE:8F:A0:68:A7:8E:6A:9A:13:6B:7C:46:3E:41:A8:BC:05:F6:5A:61:ED"]
+      }
+    }]
